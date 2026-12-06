@@ -1,0 +1,26 @@
+{
+  "name": "image-squeezer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:svd": "node scripts/test-svd.mjs",
+    "export:pdf": "node scripts/export-slides-pdf.mjs",
+    "sync:notebook": "python scripts/sync_notebook_data.py"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "puppeteer-core": "^26.0.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^7.0.0"
+  }
+}
